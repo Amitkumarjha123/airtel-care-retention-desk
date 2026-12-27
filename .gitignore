@@ -1,0 +1,12 @@
+# secrets and local settings
+.env
+# built database (rebuilt by build_db.py)
+data/care.db
+# Python caches and environments
+__pycache__/
+.pytest_cache/
+.venv/
+# not accepted as deliverables
+*.pdf
+*.zip
+*.ipynb

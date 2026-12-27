@@ -1,0 +1,4 @@
+chart,title
+chart_city_bar,Hyderabad is slowest at 30.1 hours; Bengaluru is fastest at 23.5
+chart_resolution_hist,"Half of the tickets close within 21.9 hours, but a slow tail lifts the mean to 26.1"
+chart_corr_heatmap,retention_offer_declined moves most with churn (r = 0.82)
